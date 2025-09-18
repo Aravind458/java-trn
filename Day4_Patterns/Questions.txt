@@ -1,0 +1,18 @@
+1) Print a right angled triangle using *
+2) Print only the borders of a square using *
+3) Print a left angled triangle using *
+4) Print Inverted Number Triangle(Pyramid)
+5) Print Normal Number Triangle(Pyramid)
+6) Print a Pascal Triangle
+7) Pyramid Pattern using *
+8) Floyd's Triangle
+9) Number Pyramid
+10) Floyd's Pyramid
+11) Hollow Diamond
+
+---Assignment
+12) Print Diamond Pattern using *
+13) Hour-glass pattern using *
+14) Right angled triangle using numbers
+15) Alternating 0 and 1 triangle
+16) Butterfly pattern using *

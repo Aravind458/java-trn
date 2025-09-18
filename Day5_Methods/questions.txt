@@ -1,0 +1,59 @@
+1) Print factorial of a number
+2) Print the Fibonacci series
+3) Sum of even digits using recursion
+
+4) Ravi is developing a digital locker system where each user is assigned a unique numeric access code.
+For added security, the system calculates a checksum based on the sum of even digits in the access code. 
+This checksum is then used to validate the integrity of the code during login attempts.
+Ravi wants to implement this checksum logic using recursion to keep the code clean and modular.
+
+TASK :- Write a recursive function that takes a user's access code and returns the sum of its even digits.
+Use this function to compute the checksum for the access code 84279.
+
+5) Sum of digits in a number
+6) Reverse a number using recursion
+
+7) A theme park issues 'magical tickets' with 5-digit serial numbers. A ticket is considered magical if the 
+product of its digits is divisible by 7. Write a recursive function to calculate the product of digits and 
+determine if the ticket is magical.
+
+EXAMPLE :- 1235 -> Product: 1 X 2 X 3 X 5 = 30 -> Not magical
+		   147 -> Product: 1 X 4 X 7 = 28 -> Magical
+		   
+8) Find the power of a number using recursion
+9) Find the sum of squares of digits using recursion.
+10) Count the digits in a give number using recursion.
+
+-----------------------------------------------------Assignment--------------------------------------------------------------
+
+1) Situation: You run a small business that sells handmade soaps and candles.
+You want to create gift boxes that contain equal numbers of soaps and candles without any leftovers.
+You have 36 soaps and 60 candles. 
+
+You want to pack them into gift boxes such that:
+-Each box has the same number of soaps.
+-Each box has the same number of candles.
+-No items are left behind.
+
+Goal: Find the maximum number of gift boxes you can make.
+
+2) Story: You’re organizing a local festival and need to hang two different lengths of decorative ribbon across the main street.
+You want to cut both ribbons into equal-length pieces without wasting any material.
+
+Ribbon A: 84 meters
+Ribbon B: 36 meters
+
+You want the longest possible equal length for each piece.
+
+3) Story: You’re helping a secret agent choose a secure code.
+The code must be a prime number — a number greater than 1 that has no divisors other than 1 and itself.
+
+Recursive Challenge: Write a recursive function to check if a number is prime.
+
+4) Story: You’re designing a digital vault that only unlocks with a special code.
+The code must be an Armstrong number — a number that equals the sum of its digits each raised to the power of the number of digits.
+
+For example, 153 is an Armstrong number because:
+1³ + 5³ + 3³ = 153
+
+Recursive Challenge: Write a recursive function that checks if a number is Armstrong.
